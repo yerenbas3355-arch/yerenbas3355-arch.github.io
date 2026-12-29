@@ -303,6 +303,7 @@ html[lang=ar] [dir=ltr],html[lang=ar] .bc-foot-col .big{font-family:Montserrat,A
   .bc-hero{min-height:560px}
   .bc-hero-in{padding:128px 20px 96px}
   .bc-hero h1{font-size:30px}
+  .bc-hero .ov,[dir=rtl] .bc-hero .ov{background:linear-gradient(180deg,rgba(11,42,33,.62) 0%,rgba(11,42,33,.5) 45%,rgba(11,42,33,.72) 100%)}
   .bc-hero .line{margin:24px 0 20px}
   .bc-hero p{font-size:15.5px}
   .bc-hero .arrows{display:none}

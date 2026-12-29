@@ -34,7 +34,12 @@
 
   // Açılış galerisi
   var imgs = $$('.hero-img'), dots = $$('[data-dot]'), num = $('#hero-num'), i = 0, ht;
-  function load(k) { var im = imgs[k]; if (im && im.dataset.src) { im.src = im.dataset.src; im.removeAttribute('data-src'); } }
+  function load(k) {
+    var im = imgs[k]; if (!im || !im.dataset.src) return;
+    [].forEach.call(im.parentNode.querySelectorAll('source[data-srcset]'), function (so) { so.srcset = so.dataset.srcset; so.removeAttribute('data-srcset'); });
+    if (im.dataset.srcset) { im.srcset = im.dataset.srcset; im.removeAttribute('data-srcset'); }
+    im.src = im.dataset.src; im.removeAttribute('data-src');
+  }
   function show(n) {
     if (!imgs.length) return;
     i = (n + imgs.length) % imgs.length;
