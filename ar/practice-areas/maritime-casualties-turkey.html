@@ -26,8 +26,9 @@
 <link rel="stylesheet" href="../../assets/css/fonts.css">
 <link rel="stylesheet" href="../../assets/css/fonts-ar.css">
 <link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="preload" as="image" href="../../assets/img/hero-1.webp" fetchpriority="high">
 </head>
-<body>
+<body class="is-home glass">
 <a class="skip" href="#icerik">انتقل إلى المحتوى</a>
 <div class="bc-chrome">
 <div class="bc-top">
@@ -43,14 +44,14 @@
 </div>
 <header class="bc-head">
 <div class="bc-head-in">
-<a class="bc-logo" href="../../ar/index.html" aria-label="الصفحة الرئيسية لمكتب باش وتشيليك للمحاماة"><img src="../../assets/img/logo-yatay.png" alt="مكتب باش وتشيليك للمحاماة" width="230" height="56"></a>
+<a class="bc-logo" href="../../ar/index.html" aria-label="الصفحة الرئيسية لمكتب باش وتشيليك للمحاماة"><img src="../../assets/img/logo-yatay-acik.png" alt="مكتب باش وتشيليك للمحاماة" width="230" height="56"></a>
 <button type="button" class="bc-burger" aria-expanded="false" aria-controls="bc-menu"><span aria-hidden="true"></span>القائمة</button>
 <div class="bc-menu" id="bc-menu">
 <nav class="bc-nav" aria-label="القائمة الرئيسية">
 <a href="../../ar/index.html">الرئيسية</a>
 <a href="../../ar/index.html#about">من نحن</a>
 <a href="../../ar/practice-areas/index.html" aria-current="page">مجالات العمل</a>
-<a href="../../ar/index.html#team">فريقنا</a>
+<a href="../../ar/team.html">فريقنا</a>
 <a href="../../ar/practice-areas/ship-arrest-turkey.html">حجز السفن</a>
 <a href="../../ar/contact.html">اتصل بنا</a>
 </nav>
@@ -60,6 +61,16 @@
 </header>
 </div>
 <main id="icerik">
+<div class="bc-gallery">
+<img class="hero-img on" src="../../assets/img/hero-1.webp" alt="مضيق البوسفور في إسطنبول" fetchpriority="high" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-2.webp" alt="ناقلة أثناء الإبحار" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-3.webp" alt="رافعات الميناء" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-4.webp" alt="حيدر باشا" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-5.webp" alt="جسر شهداء 15 تموز" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-6.webp" alt="سطح ناقلة" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-7.webp" alt="محطة حاويات" decoding="async">
+<img class="hero-img" data-src="../../assets/img/hero-8.webp" alt="سفينة حاويات في عرض البحر" decoding="async">
+</div>
 <section class="bc-band">
 <svg aria-hidden="true" width="620" height="620" viewBox="0 0 760 760" fill="none" stroke="#C9A45C" style="position: absolute; right: -160px; top: -200px; opacity: 0.14"><circle cx="380" cy="380" r="360" stroke-width="1"/><circle cx="380" cy="380" r="270" stroke-width="1"/><circle cx="380" cy="380" r="180" stroke-width="1" stroke-dasharray="4 8"/><path d="M380 0v760M0 380h760M111 111l538 538M649 111L111 649" stroke-width="1"/></svg>
 <div class="bc-band-in">
@@ -68,6 +79,7 @@
 
 </div>
 </section>
+<div class="bc-solid">
 <div class="bc-layout">
 <article class="bc-main">
 <img class="bc-hero-img" src="../../assets/img/alan-07.webp" alt="" decoding="async" style="">
@@ -103,6 +115,7 @@
 <nav class="side-list" aria-label="الممارسة البحرية"><p>الممارسة البحرية</p><a href="ship-arrest-turkey.html">حجز السفن في تركيا</a><a href="maritime-casualties-turkey.html">الحوادث البحرية</a><a href="maritime-law.html">قانون التجارة البحرية</a><a href="transport-law.html">النقل والخدمات اللوجستية</a><a href="index.html">مجالات العمل</a></nav>
 </aside>
 </div>
+</div>
 </main>
 <footer class="bc-foot">
 <div class="bc-foot-in">
@@ -110,7 +123,6 @@
 <div class="bc-foot-col">
 <p class="h">عنواننا</p>
 <p>تونل بلازا، رقم 95-97<br>شارع كوتلوبي، شيشلي<br>إسطنبول، تركيا</p>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=Tunnel+Plaza+Kutlubey+Sk.+No+95+%C5%9Ei%C5%9Fli+%C4%B0stanbul" target="_blank" rel="noopener noreferrer">عرض على الخريطة <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
 </div>
 <div class="bc-foot-col">
 <p class="h">تواصل معنا</p>
@@ -128,7 +140,6 @@
 <p class="small">خط الطوارئ على مدار الساعة</p>
 </div>
 </div>
-<div class="bc-foot-disc"><p>أُعدّ هذا الموقع لأغراض إعلامية فقط، وفقاً لقواعد الإعلان الصادرة عن اتحاد نقابات المحامين في تركيا. ولا يشكّل أي محتوى في هذا الموقع استشارة قانونية، وتتطلب المسائل المحددة الحصول على مشورة محامٍ.</p></div>
 <div class="bc-foot-bot">
 <div class="bc-foot-bot-in">
 <span>© 2026 مكتب باش وتشيليك للمحاماة</span>

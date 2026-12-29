@@ -25,8 +25,9 @@
 <link rel="preload" href="assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" as="image" href="assets/img/hero-1.webp" fetchpriority="high">
 </head>
-<body>
+<body class="is-home glass">
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <div class="bc-chrome">
 <div class="bc-top">
@@ -42,14 +43,14 @@
 </div>
 <header class="bc-head">
 <div class="bc-head-in">
-<a class="bc-logo" href="index.html" aria-label="Baş &amp; Çelik Hukuk Bürosu anasayfa"><img src="assets/img/logo-yatay.png" alt="Baş &amp; Çelik Hukuk Bürosu" width="230" height="56"></a>
+<a class="bc-logo" href="index.html" aria-label="Baş &amp; Çelik Hukuk Bürosu anasayfa"><img src="assets/img/logo-yatay-acik.png" alt="Baş &amp; Çelik Hukuk Bürosu" width="230" height="56"></a>
 <button type="button" class="bc-burger" aria-expanded="false" aria-controls="bc-menu"><span aria-hidden="true"></span>MENÜ</button>
 <div class="bc-menu" id="bc-menu">
 <nav class="bc-nav" aria-label="Ana menü">
 <a href="index.html">Anasayfa</a>
 <a href="hakkimizda.html">Hakkımızda</a>
 <a href="calisma-alanlari/index.html">Çalışma Alanlarımız</a>
-<a href="index.html#ekibimiz">Ekibimiz</a>
+<a href="ekibimiz.html">Ekibimiz</a>
 <a href="yayinlar/index.html">Yayınlar</a>
 <a href="mevzuat.html">Mevzuat</a>
 <a href="iletisim.html" aria-current="page">İletişim</a>
@@ -60,6 +61,16 @@
 </header>
 </div>
 <main id="icerik">
+<div class="bc-gallery">
+<img class="hero-img on" src="assets/img/hero-1.webp" alt="İstanbul Boğazı" fetchpriority="high" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-2.webp" alt="Seyir halindeki bir tanker" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-3.webp" alt="Liman vinçleri" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-4.webp" alt="Haydarpaşa" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-5.webp" alt="15 Temmuz Şehitler Köprüsü" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-6.webp" alt="Tanker güvertesi" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-7.webp" alt="Konteyner terminali" decoding="async">
+<img class="hero-img" data-src="assets/img/hero-8.webp" alt="Açık denizde bir konteyner gemisi" decoding="async">
+</div>
 <section class="bc-band">
 <svg aria-hidden="true" width="620" height="620" viewBox="0 0 760 760" fill="none" stroke="#C9A45C" style="position: absolute; right: -160px; top: -200px; opacity: 0.14"><circle cx="380" cy="380" r="360" stroke-width="1"/><circle cx="380" cy="380" r="270" stroke-width="1"/><circle cx="380" cy="380" r="180" stroke-width="1" stroke-dasharray="4 8"/><path d="M380 0v760M0 380h760M111 111l538 538M649 111L111 649" stroke-width="1"/></svg>
 <div class="bc-band-in">
@@ -67,7 +78,9 @@
 <nav class="crumbs" aria-label="Sayfa konumu"><a href="index.html">Anasayfa</a><span aria-hidden="true">›</span><span style="color:#E6E1D6;margin:0" aria-current="page">İletişim</span></nav>
 
 </div>
-</section><section style="background: #FFFFFF; border-bottom: 1px solid #E2DACB">
+</section>
+<div class="bc-solid">
+<section style="background: #FFFFFF; border-bottom: 1px solid #E2DACB">
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex: 1 1 260px; min-width: 0; padding: 52px 40px 56px; border-right: 1px solid #E2DACB; box-sizing: border-box">
 <svg width="60" height="60" viewBox="0 0 64 64" fill="none" stroke="#103B2E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 26l24-17 24 17v28a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z"/><path d="M8 26l24 17 24-17"/><rect x="18" y="14" width="28" height="20" rx="1"/><path d="M24 21h16M24 27h10"/></svg>
@@ -109,7 +122,7 @@
 <p style="margin: 28px 0 0; font-size: 14px; line-height: 1.7; color: #4A5A53">Avukatlık ilişkisi kurulmadan önce dosyanıza ilişkin gizli bilgi ve belge göndermemenizi öneririz. Ayrıntılar için <a href="kvkk-aydinlatma-metni.html">Aydınlatma Metni</a> ve <a href="kullanim-kosullari.html">Kullanım Koşulları</a> sayfalarına bakabilirsiniz.</p>
 </div>
 </div>
-<form class="bc-form mob-pad" action="https://formsubmit.co/info@basceliklaw.com" method="POST" data-next="tesekkurler.html" style="flex: 1.3 1 540px; min-width: 0; background: #FFFFFF; border: 1px solid #D8CFBD; border-radius: 4px; padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 16px">
+<form class="bc-form lt mob-pad" action="https://formsubmit.co/info@basceliklaw.com" method="POST" data-next="tesekkurler.html" style="flex: 1.3 1 540px; min-width: 0; background: #FFFFFF; border: 1px solid #D8CFBD; border-radius: 4px; padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0 0 4px; font-family: Cinzel, Georgia, serif; font-size: 24px; font-weight: 600; color: #103B2E">Bize yazın</h3>
 <input type="hidden" name="_subject" value="Web sitesi iletişim formu">
 <input type="hidden" name="_template" value="table">
@@ -131,6 +144,7 @@
 <p class="fine">Mesajınız, form hizmeti aracılığıyla info@basceliklaw.com adresine e-posta olarak iletilir. Acil durumlarda lütfen telefonla arayın.</p>
 </form>
 </section>
+</div>
 </main>
 <footer class="bc-foot">
 <div class="bc-foot-in">
@@ -138,7 +152,6 @@
 <div class="bc-foot-col">
 <p class="h">ADRESİMİZ</p>
 <p>Halide Edip Adıvar Mah.<br>Kutlubey Sokak, Tunnel Plaza<br>No: 95-97, Şişli / İstanbul</p>
-<a class="map" href="https://www.google.com/maps/search/?api=1&query=Tunnel+Plaza+Kutlubey+Sk.+No+95+%C5%9Ei%C5%9Fli+%C4%B0stanbul" target="_blank" rel="noopener noreferrer">Haritada göster <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
 </div>
 <div class="bc-foot-col">
 <p class="h">BİZE ULAŞIN</p>
@@ -156,7 +169,6 @@
 <p class="small">7/24 acil hat</p>
 </div>
 </div>
-<div class="bc-foot-disc"><p>Bu internet sitesi, Türkiye Barolar Birliği Reklam Yasağı Yönetmeliği'ne uygun olarak yalnızca bilgilendirme amacıyla hazırlanmıştır. Sitede yer alan yayınlar hukuki görüş niteliği taşımaz; somut uyuşmazlıklarda bir avukattan hukuki destek alınması gerekir.</p></div>
 <div class="bc-foot-bot">
 <div class="bc-foot-bot-in">
 <span>© 2026 Baş &amp; Çelik Hukuk Bürosu</span>
