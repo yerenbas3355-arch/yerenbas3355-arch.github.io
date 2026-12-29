@@ -57,7 +57,7 @@
   if (mq) {
     var tk = mq.firstElementChild, cards = tk.children, n = cards.length / 2, x = 0, half = 1, step = 1,
         paused = false, drag = null, moved = false, anim = null, last = 0;
-    var measure = function () { half = cards[n].offsetLeft - cards[0].offsetLeft; step = cards[1].offsetLeft - cards[0].offsetLeft; };
+    var measure = function () { half = Math.abs(cards[n].offsetLeft - cards[0].offsetLeft) || 1; step = Math.abs(cards[1].offsetLeft - cards[0].offsetLeft) || 1; };
     var wrap = function () { while (x <= -half) x += half; while (x > 0) x -= half; };
     measure(); window.addEventListener('resize', measure);
     window.addEventListener('load', measure);

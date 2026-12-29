@@ -445,3 +445,7 @@ html[lang=ru] .bc-hero-dots .num{font-family:Montserrat,Arial,sans-serif!importa
 @media (max-width:1180px){.bc-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:860px){.bc-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.bc-tiles{grid-template-columns:1fr}}
+
+/* sağdan sola sayfalarda dönen şerit soldan sağa dizilir, kart metinleri sağdan sola kalır */
+[dir=rtl] .bc-mq-track{direction:ltr}
+[dir=rtl] .bc-mq-track .bc-pt-t{direction:rtl}
