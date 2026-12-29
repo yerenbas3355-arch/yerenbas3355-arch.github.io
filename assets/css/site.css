@@ -265,11 +265,13 @@ html[lang=ar] [dir=ltr],html[lang=ar] .bc-foot-col .big{font-family:Montserrat,A
 [dir=rtl] .bc-burger span:before,[dir=rtl] .bc-burger span:after{left:auto;right:0}
 
 /* Telefon ve tablet */
-@media (max-width:1180px){
+@media (max-width:1360px){
   .bc-nav a{padding:10px 9px}
+  .bc-nav{font-size:13.5px}
   .bc-logo img{width:200px}
+  .bc-menu{gap:10px 14px}
 }
-@media (max-width:960px){
+@media (max-width:1180px){
   .bc-burger{display:inline-flex}
   .bc-menu{display:none!important;width:100%;order:3}
   .bc-menu.open{display:flex!important;flex-direction:column;align-items:stretch!important;gap:10px!important;max-height:calc(100vh - 140px);overflow-y:auto}
@@ -431,3 +433,9 @@ html[lang=ar] [dir=ltr],html[lang=ar] .bc-foot-col .big{font-family:Montserrat,A
 .bc-down:hover{border-color:#C9A45C}
 @media (prefers-reduced-motion:no-preference){.bc-down{animation:bcBob 2.4s ease-in-out infinite}@keyframes bcBob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}}
 @media (max-width:760px){.bc-hero-c h1{font-size:30px}.bc-hero-c h1 br{display:none}.bc-hero-c .eb{font-size:11px}.bc-down{bottom:84px}}
+
+/* Rusça: Cinzel'de Kiril harfi olmadığı için başlıklarda Cormorant SC */
+html[lang=ru] [style*="Cinzel"],html[lang=ru] .bc-hero h1,html[lang=ru] .bc-band h1,html[lang=ru] .prose h2,html[lang=ru] .side-card h3,html[lang=ru] .area-card h3,html[lang=ru] .card-art h2,html[lang=ru] .mev-g h3,html[lang=ru] .bc-mq .bc-pt-t{font-family:'Cormorant SC',Cinzel,Georgia,serif!important;font-weight:700!important}
+html[lang=ru] .bc-hero h1{font-size:50px}
+html[lang=ru] .bc-hero-dots .num{font-family:Montserrat,Arial,sans-serif!important;font-weight:500!important}
+@media (max-width:760px){html[lang=ru] .bc-hero h1{font-size:29px}}
