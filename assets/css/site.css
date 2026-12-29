@@ -369,7 +369,7 @@ html[lang=ar] [dir=ltr],html[lang=ar] .bc-foot-col .big{font-family:Montserrat,A
 .glass .prose .note{color:#CFC8B8;border-top-color:rgba(247,244,238,.16)}
 .glass .prose table,.glass .prose blockquote{color:#3B4A44}
 .glass .prose table strong,.glass .prose blockquote strong{color:#1E2A25}
-.glass .prose table a,.glass .prose .toc a{color:#103B2E}
+.glass .prose table a{color:#103B2E}
 .glass .side-card{box-shadow:inset 0 0 0 1px rgba(201,164,92,.35)}
 .glass .btn-dark{background:transparent;box-shadow:inset 0 0 0 1px #C9A45C}
 .glass .btn-dark:hover{background:rgba(201,164,92,.15)}
@@ -382,3 +382,38 @@ html[lang=ar] [dir=ltr],html[lang=ar] .bc-foot-col .big{font-family:Montserrat,A
   .glass .bc-band-in[style]{padding-top:170px!important;min-height:0}
 }
 [dir=rtl] a[dir=ltr]{text-align:right}
+
+/* Şeffaf konsept: açık zeminli kutular da koyu cam (KVKK tabloları hariç) */
+.glass .lt,.glass .mev-card,.glass .side-list,.glass .toc,.glass .card-art,.glass .area-card{background:rgba(11,42,33,.55)!important;border:1px solid rgba(201,164,92,.35)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#E6E1D6}
+.glass .area-card{border-top:3px solid #C9A45C!important}
+.glass .lt [style*="color: #103B2E"],.glass .lt [style*="color: #1E2A25"]{color:#F7F4EE!important}
+.glass .lt [style*="color: #3B4A44"],.glass .lt [style*="color: #4A5A53"]{color:#D9D3C5!important}
+.glass .lt [style*="color: #6B5A35"]{color:#C9A45C!important}
+.glass .lt [style*="solid #E2DACB"],.glass .lt [style*="solid #EFEAE0"]{border-color:rgba(247,244,238,.14)!important}
+.glass .lt svg[stroke="#103B2E"]{stroke:#C9A45C}
+.glass .bc-form input:not([type=checkbox]):not(.hp),.glass .bc-form textarea,.glass .bc-form select{background:rgba(247,244,238,.06)!important;border-color:rgba(247,244,238,.28)!important;color:#F7F4EE!important;transition:border-color .15s,box-shadow .15s}
+.glass .bc-form input::placeholder{color:#BDB7A8}
+.glass .bc-form input:not([type=checkbox]):focus,.glass .bc-form textarea:focus,.glass .bc-form select:focus{outline:none;border-color:#C9A45C!important;box-shadow:0 0 0 1px #C9A45C}
+.glass .bc-form input:invalid:not(:placeholder-shown),.glass .bc-form textarea:invalid:not(:placeholder-shown){border-color:#E59A7E!important}
+.glass .bc-form select option{color:#1E2A25;background:#F7F4EE}
+.glass .bc-form input[type=checkbox]{accent-color:#C9A45C}
+.glass .lt button[type=submit]{background:#C9A45C!important;color:#0B2A21!important}
+.glass .lt button[type=submit]:hover{background:#D8B670!important}
+.glass .lt button[type=submit] svg{stroke:#0B2A21}
+.glass .bc-form .fine{color:#BDB7A8}
+.glass .bc-form .err{color:#F2A58C}
+.glass .mev-g .no{color:#C9A45C}
+.glass .mev-g h3{color:#F7F4EE}
+.glass .mev-g li{border-bottom-color:rgba(247,244,238,.14)}
+.glass .mev-g a{color:#E6E1D6}
+.glass .mev-g a svg{stroke:#C9A45C}
+.glass .bc-law:hover span{color:#C9A45C;text-decoration:none}
+.glass .side-list p,.glass .toc p{color:#C9A45C}
+.glass .side-list a{color:#E6E1D6;border-top-color:rgba(247,244,238,.14)}
+.glass .side-list a:hover,.glass .side-list a[aria-current]{color:#C9A45C}
+.glass .prose .toc a{color:#E6E1D6;text-decoration:none}
+.glass .prose .toc a:hover{color:#C9A45C}
+.glass .card-art .cat{color:#C9A45C}
+.glass .card-art h2,.glass .area-card h3{color:#F7F4EE}
+.glass .card-art p,.glass .area-card p{color:#D9D3C5}
+.glass .card-art:hover h2,.glass a.area-card:hover h3{color:#C9A45C}
