@@ -1,25 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.basceliklaw.com/</loc></url>
+<url><loc>https://www.basceliklaw.com/hakkimizda.html</loc></url>
+<url><loc>https://www.basceliklaw.com/mevzuat.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/deniz-ticareti-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/tasima-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/calisma-alanlari/ozel-hukuk.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/ticaret-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/sirketler-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/calisma-alanlari/sozlesmeler-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/sigorta-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/tahkim-ve-arabuluculuk.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/icra-ve-iflas-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/is-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/calisma-alanlari/bankacilik-ve-finans-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/calisma-alanlari/rekabet-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/kisisel-verilerin-korunmasi.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/cevre-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/calisma-alanlari/fikri-mulkiyet-hukuku.html</loc></url>
 <url><loc>https://www.basceliklaw.com/calisma-alanlari/idare-hukuku.html</loc></url>
-<url><loc>https://www.basceliklaw.com/avukatlar/yusuf-eren-bas.html</loc></url>
-<url><loc>https://www.basceliklaw.com/avukatlar/mert-batuhan-celik.html</loc></url>
+<url><loc>https://www.basceliklaw.com/calisma-alanlari/ozel-hukuk.html</loc></url>
 <url><loc>https://www.basceliklaw.com/yayinlar/</loc></url>
 <url><loc>https://www.basceliklaw.com/yayinlar/gemilerin-ihtiyati-haczi.html</loc></url>
 <url><loc>https://www.basceliklaw.com/yayinlar/deniz-kazalarinda-delil-tespiti-ve-deniz-raporu.html</loc></url>
@@ -29,10 +25,13 @@
 <url><loc>https://www.basceliklaw.com/iletisim.html</loc></url>
 <url><loc>https://www.basceliklaw.com/kvkk-aydinlatma-metni.html</loc></url>
 <url><loc>https://www.basceliklaw.com/cerez-politikasi.html</loc></url>
-<url><loc>https://www.basceliklaw.com/yasal-uyari.html</loc></url>
+<url><loc>https://www.basceliklaw.com/kullanim-kosullari.html</loc></url>
 <url><loc>https://www.basceliklaw.com/en/privacy-notice.html</loc></url>
 <url><loc>https://www.basceliklaw.com/en/cookie-policy.html</loc></url>
-<url><loc>https://www.basceliklaw.com/en/legal-notice.html</loc></url>
+<url><loc>https://www.basceliklaw.com/en/terms-of-use.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/privacy-notice.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/cookie-policy.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/terms-of-use.html</loc></url>
 <url><loc>https://www.basceliklaw.com/en/</loc></url>
 <url><loc>https://www.basceliklaw.com/en/practice-areas/</loc></url>
 <url><loc>https://www.basceliklaw.com/en/practice-areas/maritime-law.html</loc></url>
@@ -40,4 +39,11 @@
 <url><loc>https://www.basceliklaw.com/en/practice-areas/ship-arrest-turkey.html</loc></url>
 <url><loc>https://www.basceliklaw.com/en/practice-areas/maritime-casualties-turkey.html</loc></url>
 <url><loc>https://www.basceliklaw.com/en/contact.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/practice-areas/</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/practice-areas/maritime-law.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/practice-areas/transport-law.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/practice-areas/ship-arrest-turkey.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/practice-areas/maritime-casualties-turkey.html</loc></url>
+<url><loc>https://www.basceliklaw.com/ar/contact.html</loc></url>
 </urlset>
