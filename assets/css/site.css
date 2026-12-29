@@ -439,3 +439,9 @@ html[lang=ru] [style*="Cinzel"],html[lang=ru] .bc-hero h1,html[lang=ru] .bc-band
 html[lang=ru] .bc-hero h1{font-size:50px}
 html[lang=ru] .bc-hero-dots .num{font-family:Montserrat,Arial,sans-serif!important;font-weight:500!important}
 @media (max-width:760px){html[lang=ru] .bc-hero h1{font-size:29px}}
+
+/* Çalışma alanları ızgarası: son satırdaki kart büyümesin */
+.bc-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media (max-width:1180px){.bc-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.bc-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.bc-tiles{grid-template-columns:1fr}}
